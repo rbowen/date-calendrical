@@ -1,0 +1,13 @@
+ChangeLog
+lib/Date/Armenian.pm
+lib/Date/Calendrical.pm
+lib/Date/Egyptian.pm
+LICENSE
+Makefile.PL
+MANIFEST
+README
+t/00load.t
+t/01math.t
+t/02basics.t
+t/03egyptian.t
+t/04armenian.t
